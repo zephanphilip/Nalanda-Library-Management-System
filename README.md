@@ -5,7 +5,7 @@ Tech: Node.js, Express, MongoDB (Mongoose), GraphQL (Apollo Server), JWT + AES e
 ## Setup
 
 1. Clone the repository
-2. `cd nalanda-backend`
+2. `cd backend`
 3. create .env and update values:
    - `MONGODB_URI`
    - `JWT_SECRET` (strong random string)
