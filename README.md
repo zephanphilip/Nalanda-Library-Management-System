@@ -3,11 +3,11 @@
 Tech: Node.js, Express, MongoDB (Mongoose), GraphQL (Apollo Server), JWT + AES encryption
 
 ## Live Links
-Swagger docs: `https://nalanda-library-management-system-uehy.onrender.com/api/docs`
-GraphQL Playground (Apollo): `https://nalanda-library-management-system-uehy.onrender.com/graphql` 
+- Swagger docs: `https://nalanda-library-management-system-uehy.onrender.com/api/docs`
+- GraphQL Playground (Apollo): `https://nalanda-library-management-system-uehy.onrender.com/graphql` 
 
-Example Admin User Credentials: email: `admin@test.local`, password: `admin123`
-Example Member User Credentials: email: `james@test.com`, password: `james123`
+- Example Admin User Credentials: email: `admin@test.local`, password: `admin123`
+- Example Member User Credentials: email: `james@test.com`, password: `james123`
 
 ## Setup to run Locally
 
