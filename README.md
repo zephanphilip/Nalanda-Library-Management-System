@@ -2,7 +2,11 @@
 
 Tech: Node.js, Express, MongoDB (Mongoose), GraphQL (Apollo Server), JWT + AES encryption
 
-## Setup
+## Live Links
+Swagger docs: `https://nalanda-library-management-system-uehy.onrender.com/api/docs`
+GraphQL Playground (Apollo): `https://nalanda-library-management-system-uehy.onrender.com/graphql` 
+
+## Setup to run Locally
 
 1. Clone the repository
 2. `cd backend`
@@ -12,8 +16,9 @@ Tech: Node.js, Express, MongoDB (Mongoose), GraphQL (Apollo Server), JWT + AES e
    - `AES_SECRET` (exactly 32 characters)
 4. Install: 
 `npm install`
-5. admin user credentials
-email: `admin@test.local`  password: `admin123`
+5. Optional - You can seed Admin user and Books Datas. 
+To seed Admin user : `node seed.js` -> email : `admin@test.local` password `admin123`. 
+To seed sample book datas : `node seedBooks.js`
 6. Start server: 
 `npm run dev`
 Server runs on `http://localhost:4000` (default).
@@ -199,4 +204,4 @@ GraphQL queries/mutations:
 - Role-based access control with `Admin` / `Member`.
 
 ## Special Note
-I prioritized timely completion of all required tasks. The optional items were not included so I could focus on delivering the core requirements  before deadline(Within a day itself). I did implement Swagger documentation for the APIs and also added a due date feature for borrowed books.
+I prioritized timely completion of all required tasks. The optional items BitBucket and AWS were not included so I could focus on delivering the core requirements before the deadline (completed within a day). I implemented Swagger documentation for the APIs, added a due date feature for borrowed books, and also deployed the application on Render.com.
